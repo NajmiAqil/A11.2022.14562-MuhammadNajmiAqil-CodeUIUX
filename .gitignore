@@ -1,0 +1,15 @@
+.venv/
+backend/.venv/
+**/__pycache__/
+**/*.py[cod]
+*.pth
+*.pkl
+*.pt
+*.bin
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+.dart_tool/
+*.log
+.kaggle_dataset/
+training_dataset/
