@@ -2,7 +2,6 @@
 backend/.venv/
 **/__pycache__/
 **/*.py[cod]
-*.pth
 *.pkl
 *.pt
 *.bin
@@ -12,4 +11,3 @@ build/
 .dart_tool/
 *.log
 .kaggle_dataset/
-training_dataset/
